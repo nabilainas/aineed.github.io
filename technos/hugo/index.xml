@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Hugo on Nabil AÏNAS</title>
+    <link>https://aineed.dev/technos/hugo/</link>
+    <description>Recent content in Hugo on Nabil AÏNAS</description>
+    <generator>Hugo</generator>
+    <language>fr</language>
+    <lastBuildDate>Sun, 27 Dec 2026 16:46:29 +0100</lastBuildDate>
+    <atom:link href="https://aineed.dev/technos/hugo/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Mon blog s&#39;est mis à vendre des machines à sous : anatomie d&#39;un détournement de domaine sur GitHub Pages</title>
+      <link>https://aineed.dev/posts/domaine-detourne-github-pages/</link>
+      <pubDate>Sun, 27 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://aineed.dev/posts/domaine-detourne-github-pages/</guid>
+      <description>Un dépôt supprimé, un DNS oublié, et mon domaine s&amp;rsquo;est retrouvé à servir du spam de casino dans Google. Retour sur le diagnostic, la récupération et la prévention.</description>
+    </item>
+  </channel>
+</rss>
